@@ -1,0 +1,434 @@
+[
+  {
+    "category": "AGILITY",
+    "name": "Catch"
+  },
+  {
+    "category": "AGILITY",
+    "name": "Dodge"
+  },
+  {
+    "category": "AGILITY",
+    "name": "Diving Catch"
+  },
+  {
+    "category": "AGILITY",
+    "name": "Diving Tackle"
+  },
+  {
+    "category": "AGILITY",
+    "name": "Defensive"
+  },
+  {
+    "category": "AGILITY",
+    "name": "Hit & Run"
+  },
+  {
+    "category": "AGILITY",
+    "name": "Leap"
+  },
+  {
+    "category": "AGILITY",
+    "name": "Jump Up"
+  },
+  {
+    "category": "AGILITY",
+    "name": "Safe Pair of Hands"
+  },
+  {
+    "category": "AGILITY",
+    "name": "Sidestep"
+  },
+  {
+    "category": "AGILITY",
+    "name": "Sprint"
+  },
+  {
+    "category": "AGILITY",
+    "name": "Sure Feet"
+  },
+  {
+    "category": "DEVIOUS",
+    "name": "Dirty Player"
+  },
+  {
+    "category": "DEVIOUS",
+    "name": "Eye Gouge"
+  },
+  {
+    "category": "DEVIOUS",
+    "name": "Fumblerooski"
+  },
+  {
+    "category": "DEVIOUS",
+    "name": "Lethal Flight"
+  },
+  {
+    "category": "DEVIOUS",
+    "name": "Lone Fouler"
+  },
+  {
+    "category": "DEVIOUS",
+    "name": "Pile Diver"
+  },
+  {
+    "category": "DEVIOUS",
+    "name": "Put the Boot In"
+  },
+  {
+    "category": "DEVIOUS",
+    "name": "Quick Fool"
+  },
+  {
+    "category": "DEVIOUS",
+    "name": "Saboteur"
+  },
+  {
+    "category": "DEVIOUS",
+    "name": "Shadowing"
+  },
+  {
+    "category": "DEVIOUS",
+    "name": "Sneaky Git"
+  },
+  {
+    "category": "DEVIOUS",
+    "name": "Violent Innovator"
+  },
+  {
+    "category": "GENERAL",
+    "name": "Block"
+  },
+  {
+    "category": "GENERAL",
+    "name": "Dauntless"
+  },
+  {
+    "category": "GENERAL",
+    "name": "Fend"
+  },
+  {
+    "category": "GENERAL",
+    "name": "Frenzy"
+  },
+  {
+    "category": "GENERAL",
+    "name": "Kick"
+  },
+  {
+    "category": "GENERAL",
+    "name": "Pro"
+  },
+  {
+    "category": "GENERAL",
+    "name": "Steady Footing"
+  },
+  {
+    "category": "GENERAL",
+    "name": "Strip Ball"
+  },
+  {
+    "category": "GENERAL",
+    "name": "Sure Hands"
+  },
+  {
+    "category": "GENERAL",
+    "name": "Tackle"
+  },
+  {
+    "category": "GENERAL",
+    "name": "Taunt"
+  },
+  {
+    "category": "GENERAL",
+    "name": "Wrestle"
+  },
+  {
+    "category": "MUTATION",
+    "name": "Big Hand"
+  },
+  {
+    "category": "MUTATION",
+    "name": "Claws"
+  },
+  {
+    "category": "MUTATION",
+    "name": "Disturbing Presence"
+  },
+  {
+    "category": "MUTATION",
+    "name": "Extra Arms"
+  },
+  {
+    "category": "MUTATION",
+    "name": "Foul Appearance"
+  },
+  {
+    "category": "MUTATION",
+    "name": "Horns"
+  },
+  {
+    "category": "MUTATION",
+    "name": "Iron Hard Skin"
+  },
+  {
+    "category": "MUTATION",
+    "name": "Monstrous Mouth"
+  },
+  {
+    "category": "MUTATION",
+    "name": "Prehensile Tail"
+  },
+  {
+    "category": "MUTATION",
+    "name": "Tentacles"
+  },
+  {
+    "category": "MUTATION",
+    "name": "Two Heads"
+  },
+  {
+    "category": "MUTATION",
+    "name": "Very Long Legs"
+  },
+  {
+    "category": "PASSING",
+    "name": "Accurate"
+  },
+  {
+    "category": "PASSING",
+    "name": "Cannoneer"
+  },
+  {
+    "category": "PASSING",
+    "name": "Cloud Burster"
+  },
+  {
+    "category": "PASSING",
+    "name": "Dump-Off"
+  },
+  {
+    "category": "PASSING",
+    "name": "Give and Go"
+  },
+  {
+    "category": "PASSING",
+    "name": "Hail Mary Pass"
+  },
+  {
+    "category": "PASSING",
+    "name": "Leader"
+  },
+  {
+    "category": "PASSING",
+    "name": "Nerves of Steel"
+  },
+  {
+    "category": "PASSING",
+    "name": "On the Ball"
+  },
+  {
+    "category": "PASSING",
+    "name": "Pass"
+  },
+  {
+    "category": "PASSING",
+    "name": "Punt"
+  },
+  {
+    "category": "PASSING",
+    "name": "Safe Pass"
+  },
+  {
+    "category": "STRENGTH",
+    "name": "Arm Bar"
+  },
+  {
+    "category": "STRENGTH",
+    "name": "Brawler"
+  },
+  {
+    "category": "STRENGTH",
+    "name": "Break Tackle"
+  },
+  {
+    "category": "STRENGTH",
+    "name": "Bullseye"
+  },
+  {
+    "category": "STRENGTH",
+    "name": "Grab"
+  },
+  {
+    "category": "STRENGTH",
+    "name": "Guard"
+  },
+  {
+    "category": "STRENGTH",
+    "name": "Juggernaut"
+  },
+  {
+    "category": "STRENGTH",
+    "name": "Mighty Blow"
+  },
+  {
+    "category": "STRENGTH",
+    "name": "Multiple Block"
+  },
+  {
+    "category": "STRENGTH",
+    "name": "Stand Firm"
+  },
+  {
+    "category": "STRENGTH",
+    "name": "Strong Arm"
+  },
+  {
+    "category": "STRENGTH",
+    "name": "Thick Skull"
+  },
+  {
+    "category": "TRAITS",
+    "name": "Always Hungry"
+  },
+  {
+    "category": "TRAITS",
+    "name": "Animal Savagery"
+  },
+  {
+    "category": "TRAITS",
+    "name": "Animosity"
+  },
+  {
+    "category": "TRAITS",
+    "name": "Ball & Chain"
+  },
+  {
+    "category": "TRAITS",
+    "name": "BloodLust"
+  },
+  {
+    "category": "TRAITS",
+    "name": "Bombardier"
+  },
+  {
+    "category": "TRAITS",
+    "name": "Bone Head"
+  },
+  {
+    "category": "TRAITS",
+    "name": "Breath Fire"
+  },
+  {
+    "category": "TRAITS",
+    "name": "Chainsaw"
+  },
+  {
+    "category": "TRAITS",
+    "name": "Decay"
+  },
+  {
+    "category": "TRAITS",
+    "name": "Drunkard"
+  },
+  {
+    "category": "TRAITS",
+    "name": "Hatred"
+  },
+  {
+    "category": "TRAITS",
+    "name": "Hypnotic Gaze"
+  },
+  {
+    "category": "TRAITS",
+    "name": "Infected"
+  },
+  {
+    "category": "TRAITS",
+    "name": "Insignificant"
+  },
+  {
+    "category": "TRAITS",
+    "name": "Kick Team-mate"
+  },
+  {
+    "category": "TRAITS",
+    "name": "Loner"
+  },
+  {
+    "category": "TRAITS",
+    "name": "My Ball"
+  },
+  {
+    "category": "TRAITS",
+    "name": "No Ball"
+  },
+  {
+    "category": "TRAITS",
+    "name": "Pick-Me-Up"
+  },
+  {
+    "category": "TRAITS",
+    "name": "Pogo"
+  },
+  {
+    "category": "TRAITS",
+    "name": "Projectile Vomit"
+  },
+  {
+    "category": "TRAITS",
+    "name": "Really Stupid"
+  },
+  {
+    "category": "TRAITS",
+    "name": "Regeneration"
+  },
+  {
+    "category": "TRAITS",
+    "name": "Right Stuff"
+  },
+  {
+    "category": "TRAITS",
+    "name": "Secret Weapon"
+  },
+  {
+    "category": "TRAITS",
+    "name": "Stab"
+  },
+  {
+    "category": "TRAITS",
+    "name": "Stunty"
+  },
+  {
+    "category": "TRAITS",
+    "name": "Swoop"
+  },
+  {
+    "category": "TRAITS",
+    "name": "Take Root"
+  },
+  {
+    "category": "TRAITS",
+    "name": "Throw Team-Mate"
+  },
+  {
+    "category": "TRAITS",
+    "name": "Timm-ber!"
+  },
+  {
+    "category": "TRAITS",
+    "name": "Titchy"
+  },
+  {
+    "category": "TRAITS",
+    "name": "Trickster"
+  },
+  {
+    "category": "TRAITS",
+    "name": "Unchanneled Fury"
+  },
+  {
+    "category": "TRAITS",
+    "name": "Unsteady"
+  }
+]

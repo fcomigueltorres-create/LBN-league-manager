@@ -1,0 +1,218 @@
+[
+  {
+    "name": "PRAYERS TO NUFFLE",
+    "type": "Common",
+    "qtyRange": "0-3",
+    "maxQty": 3,
+    "costPerUnit": 10000,
+    "teamRestriction": "Any",
+    "description": "For each Prayer to Nuffle purchased, a D16 is rolled (re-rolling duplicates) and a table is consulted for the effect, which lasts until the end of the game. If a Prayer requires players to be selected, Star Players cannot be chosen."
+  },
+  {
+    "name": "PART-TIME ASSISTANT COACHES",
+    "type": "Common",
+    "qtyRange": "0-5",
+    "maxQty": 5,
+    "costPerUnit": 20000,
+    "teamRestriction": "Any",
+    "description": "Increases the number of Assistant Coaches by 1 for each Part-time Assistant Coach purchased, for the duration of the game."
+  },
+  {
+    "name": "TEMP AGENCY CHEERLEADERS",
+    "type": "Common",
+    "qtyRange": "0-5",
+    "maxQty": 5,
+    "costPerUnit": 5000,
+    "teamRestriction": "Any",
+    "description": "Increases the number of Cheerleaders by 1 for each Temp Agency Cheerleader purchased, for the duration of the game."
+  },
+  {
+    "name": "TEAM MASCOT",
+    "type": "Common",
+    "qtyRange": "0-1",
+    "maxQty": 1,
+    "costPerUnit": 25000,
+    "teamRestriction": "Any",
+    "description": "Effect 1: A team gains an additional Team Re-roll for each half. When using this Re-roll, a D6 must be rolled: on a 4+, it's used normally; on a 1-3, the Mascot is ineffective, the Re-roll is lost for that half, but another Team Re-roll can be used instead.\n\nEffect 2: Can re-roll any natural 1s when rolling the D6 for the Cheering Fans result on the Kick-off Event Table."
+  },
+  {
+    "name": "WEATHER MAGE",
+    "type": "Common",
+    "qtyRange": "0-1",
+    "maxQty": 1,
+    "costPerUnit": 25000,
+    "teamRestriction": "Any",
+    "description": "Once per game, at the start of any of your Turns, you can roll on the  Weather Table, applying a modifier of up to +2 or -2. The resulting weather conditions apply immediately and last until a Changing Weather result is rolled on the Kick-off Event Table."
+  },
+  {
+    "name": "BLITZER'S BEST KEGS",
+    "type": "Common",
+    "qtyRange": "0-2",
+    "maxQty": 2,
+    "costPerUnit": 50000,
+    "teamRestriction": "Any",
+    "description": "For each Blitzer's Best Keg purchased, apply a +1 modifier to the roll whenever recovering a Knocked-out player, for the duration of the game."
+  },
+  {
+    "name": "CANOPIC JAR",
+    "type": "Common",
+    "qtyRange": "0-1",
+    "maxQty": 1,
+    "costPerUnit": 50000,
+    "teamRestriction": "Any",
+    "description": "Once per game, at the start of their team turn, a team that has purchased a Canopic Jar may open it. Roll a D6 and consult the chart below:\n\nD6 RESULT\n\n1 UNHOLY CURSE: It seems that was a bad jar... Randomly select two of your players on the pitch. For the duration of the Drive, those players reduce their MA and AV by 1.\n\n2 BLESSING OF PTRA: The holy light of Ptra shines from this jar. Randomly select two of your players on the pitch. For the duration of the Drive, those players gain the Disturbing Presence Skill.\n\n3 BLESSING OF BASTH: The jar contains offerings to Basth, goddess of grace, and her blessing is swift in coming. Choose one of your players on the pitch. Once during the Drive, when that player fails a Dodge Roll, you may choose to pass it instead.\n\n4 BLESSING OF QU'APH: A veil of shadows seeps from the jar, a blessing from the god of subtlety. Randomly select one of your players on the pitch. For the duration of the Drive, that player gains the Trickster Trait.\n\n5 BLESSING OF GEHEB: Geheb's strength flows out and infuses the players. Randomly select one of your players on the pitch. For the duration of the Drive, those players increase their AV by 1 and gain the Mighty Blow Skill.\n\n6 BLESSINGS OF KHSAR: A mote of power from the Desert Wind spills from the jar to empower the team for a moment of glory. Until the end of the team turn, all players on your team increase their MA by 1. However, at the end of the Drive, randomly select a player that was on the pitch when the Drive ended. The selected player is placed in the Reserves Box and cannot be set up on the pitch for the next Drive."
+  },
+  {
+    "name": "BRIBES",
+    "type": "Common",
+    "qtyRange": "0-3",
+    "maxQty": 3,
+    "costPerUnit": 100000,
+    "teamRestriction": "Any",
+    "description": "When a player is Sent-off, after any attempt to Argue the Call, a Bribe can be used. Roll a D6: on a 2+, the player is not Sent-off (and no Turnover is caused); on a natural 1, the referee pockets the Bribe, the player is still Sent-off, and the Bribe is lost.\n\n*50,000 GOLD PIECES FOR TEAMS WITH THE 'BRIBERY AND CORRUPTION' SPECIAL RULE."
+  },
+  {
+    "name": "EXTRA TEAM TRAINING",
+    "type": "Common",
+    "qtyRange": "0-8",
+    "maxQty": 8,
+    "costPerUnit": 100000,
+    "teamRestriction": "Any",
+    "description": "Coaches can pay to incentivize players for additional training sessions, granting an additional Team Re-roll for the duration of the  game."
+  },
+  {
+    "name": "WANDERING APOTHECARY",
+    "type": "Common",
+    "qtyRange": "0-2",
+    "maxQty": 2,
+    "costPerUnit": 100000,
+    "teamRestriction": "Any that can buy an Apothecary",
+    "description": "Freelance medical professionals travel between stadia to offer \"additional patching up\" for a fee. A team that purchases one can use them once per game, like a regular Apothecary."
+  },
+  {
+    "name": "HALFLING MASTER CHEF",
+    "type": "Common",
+    "qtyRange": "0-1",
+    "maxQty": 1,
+    "costPerUnit": 300000,
+    "teamRestriction": "Any",
+    "description": "At the start of each half, before Kick-off, a team with a Halfling Master Chef rolls three D6s. For each roll of a 4+, the team gains an additional Team Re-roll for the half, and the opposition loses a Team Re-roll for the half. Team Re-rolls granted by Skills, Traits, or other special rules cannot be lost this way.\n\n*100,000 GOLD PIECES FOR HALFLING TEAMS."
+  },
+  {
+    "name": "MERCENARY PLAYERS",
+    "type": "Common",
+    "qtyRange": "0-3",
+    "maxQty": 3,
+    "costPerUnit": 0,
+    "teamRestriction": "Any",
+    "description": "Any team can hire Mercenary Players from their Team Roster, costing an additional 30,000 gold pieces to induce. An example is given: \"a Mercenary Human Lineman would cost 80,000 gold pieces - 50,000 for their initial cost, plus 30,000 for being a Mercenary.\"\n\nMercenary Players count as their specific player type but cannot be used to increase the number of specific player types allowed on a team. However, players missing their next game do not count towards the total number of a player type.\n\nMercenary Players automatically gain the \"Loner (4+) Trait\" and can be given a single Primary Skill for \"50,000 gold pieces.\" Unlike Journeymen, Mercenary Players \"cannot be hired during the Post-game Sequence.\""
+  },
+  {
+    "name": "STAR PLAYERS",
+    "type": "Common",
+    "qtyRange": "0-2",
+    "maxQty": 2,
+    "costPerUnit": 0,
+    "teamRestriction": "Any",
+    "description": "A team can hire a maximum of two Star Players per game, but this cannot increase the total players on a team above 16 (missing players don't count).\n\nStar Players hired as a pair count as one choice but take up two roster spaces.\n\nBoth teams can hire the same Star Player, with one being a \"very talented imposter.\"\n\nStar Players cannot earn Star Player Points, MVP, or Player Advancements. Casualty Rolls against them are waived as they are wealthy enough for medical and resurrection spells.\n\nA list of available Star Players is found on pages 193-196, and additional Star Players can be found in a PDF at warhammer-community.com."
+  },
+  {
+    "name": "BRETONNIAN PASTRIES",
+    "type": "Common",
+    "qtyRange": "0-1",
+    "maxQty": 1,
+    "costPerUnit": 15000,
+    "teamRestriction": "Any",
+    "description": "Once per game, if a team has Bretonnian Pastries and a player on the team has been Knocked-out, the Coach may declare they are using Bretonnian Pastries. The Coach rolls a D6, and on a 2+ the player is placed in the Reserves Box of their Dugout instead. On a natural 1, the player awakens, eats the pastry and promptly enters a food coma – they are still Knocked-out and the Pastries are lost."
+  },
+  {
+    "name": "BRETONNIAN DAMSEL",
+    "type": "Common",
+    "qtyRange": "0-1",
+    "maxQty": 1,
+    "costPerUnit": 150000,
+    "teamRestriction": "Any",
+    "description": "Once per game, a Bretonnian Damsel can cast either Zap! (see page 149 of the Blood Bowl rulebook) or High Winds:\n\nHIGH WINDS: At the end of any Turn, before the next Turn begins, you may select any square on the pitch. Roll a D6 for any player that is in or adjacent to the selected square. For adjacent players, on a roll of a 2+, the player is Pushed Back away from the chosen square into a square of your choice. For a player in the selected square, on a roll of a 4+, they are immediately Knocked Down. On any other result, nothing happens."
+  },
+  {
+    "name": "INFAMOUS COACHING STAFF",
+    "type": "0-1 Infamous Coaching Staff",
+    "qtyRange": "0-1",
+    "maxQty": 1,
+    "costPerUnit": 0,
+    "teamRestriction": "Any",
+    "description": "These staff are famous and travel to help struggling teams. Their operations and costs vary, specifically mentioning \"Josef Bugman\" as an example, with other staff available in \"other Blood Bowl publications.\" Both teams can hire the same named Infamous Coaching Staff."
+  },
+  {
+    "name": "JOSEF BUGMAN",
+    "type": "0-1 Infamous Coaching Staff",
+    "qtyRange": "0-1",
+    "maxQty": 1,
+    "costPerUnit": 100000,
+    "teamRestriction": "Any",
+    "description": "Josef Bugman's association with \"Beer and Blood Bowl,\" his presence on the coaching circuit, and his lucrative sponsorship with \"Bugman's XXXXXX.\" Hiring Josef Bugman provides benefits, but he cannot be hired as a Star Player.\n\n\"BUGMAN'S XXXXXX\": For the duration of the game, apply a +1 modifier to the roll whenever you are rolling to recover a Knocked-out player.\n\n\"DWARFEN WISDOM\": Once per game, after teams have been set up but before Kick-off, a team that has hired Josef Bugman can remove D3 of their players from the pitch and set them up again following all of the usual restrictions."
+  },
+  {
+    "name": "WIZARD",
+    "type": "0-1 Wizard",
+    "qtyRange": "0-1",
+    "maxQty": 1,
+    "costPerUnit": 0,
+    "teamRestriction": "Any",
+    "description": "The Colleges of Magic are \"huge fans of Blood Bowl,\" and Wizards use their \"magical gifts\" to aid teams for \"gold coins.\"\n\nWizards vary in cost. Rules for a \"Sports-Wizard\" are provided here, while other named Wizards are in other Blood Bowl publications.\n\nOther Wizards have their own entry listing cost, hiring teams, and special rules.\n\nBoth teams can hire the same named Wizard."
+  },
+  {
+    "name": "SPORTS-WIZARD",
+    "type": "0-1 Wizard",
+    "qtyRange": "0-1",
+    "maxQty": 1,
+    "costPerUnit": 150000,
+    "teamRestriction": "Any",
+    "description": "Sports-Wizards are there to entertain, using their array of magical powers to delight and amaze the fans. Fireballs will flash above the pitch, and occasionally a player may find themselves turned into a frog before inexplicably turning back when they least expect it - if they turn back at all that is!\n\nSpell Casting Rule: Once per game, a Sports-Wizard can cast one of the following two spells:\n\nSpell 1: FIREBALL\nAt the end of any Turn, before the next Turn begins, you may select any square on the pitch. Roll a D6 for any player that is in or adjacent to the selected square. On a 1-3, they avoid the fireball and nothing happens. On a 4+, the player has been hit by the fireball.\n\nAny Standing player that is hit by the fireball is immediately Knocked Down and a +1 modifier is applied to the Armour Roll. Any Prone or Stunned player that is hit by a fireball will immediately have an Armour Roll made against them, applying a +1 modifier to the Armour Roll. These modifiers must always be applied.\n\nSpell 2: ZAP!\nAt the end of any Turn, before the next Turn begins, you may select any player on the pitch and roll a D6. If the roll on the D6 is less than the selected player's ST, or the roll is a natural 1, then nothing happens. If the roll on the D6 is equal to or higher than the selected player's ST, or the roll is a natural 6, then the player is turned into a Frog. If they were holding the ball then it will Bounce from their square.\n\nFrog Profile:\nMA\n5\nST\n1\nAG\n2+\nPA\n-\nAV\n5+\nSkills & Traits\nDodge, Leap, No Ball, Stunty, Titchy, Very Long Legs\n\n\nFrog Casualty Rules: If a Frog suffers a Casualty, do not make a Casualty Roll for them. Instead, they will automatically suffer the Badly Hurt result. An Apothecary cannot be used on a Frog. At the end of the current Drive, the player turned into a Frog will return to normal with no ill effects and be put in the Reserves Box ready for the next Drive."
+  },
+  {
+    "name": "BIASED REFEREE",
+    "type": "0-1 Biased Referee",
+    "qtyRange": "0-1",
+    "maxQty": 1,
+    "costPerUnit": 0,
+    "teamRestriction": "Any",
+    "description": "Referees can become stars, gather a following for \"unorthodox calls, strange antics, or clear bias.\" Teams can pay to have a ref on their payroll. Rules and cost for a \"Dodgy League Rep\" are provided, but other named Biased Referees may exist in other publications with their own entries, costs, and special rules. Both teams can hire the same named Biased Referee."
+  },
+  {
+    "name": "DODGY LEAGUE REP",
+    "type": "0-1 Biased Referee",
+    "qtyRange": "0-1",
+    "maxQty": 1,
+    "costPerUnit": 120000,
+    "teamRestriction": "Any",
+    "description": "While many referees accept bribes on a case-by-case basis, some offer their \"entire services to a specific team for the entire game!\"\n\nCLOSE SCRUTINY: Immediately after an opposition player performs a Foul Action and is not Sent-off, roll a D6. On a 1-4, nothing happens. On a 5+, the opposition player is immediately Sent-off.\n\n\"I DIDN'T SEE A THING!\": Whenever attempting to Argue the Call, apply a +1 modifier to the roll. A natural 1 still counts as \"You're Outta Here!\" as normal.\n\n*80,000 GOLD PIECES FOR TEAMS WITH THE 'BRIBERY AND CORRUPTION' SPECIAL RULE."
+  },
+  {
+    "name": "PLAGUE DOCTOR",
+    "type": "Common",
+    "qtyRange": "0-1",
+    "maxQty": 1,
+    "costPerUnit": 100000,
+    "teamRestriction": "Favoured of Nurgle",
+    "description": "Plague Doctors are common sideline staff for Nurgle-aligned teams, skilled in dealing with virulent strains. Once per game, a team with a Plague Doctor can re-roll a failed Regeneration Roll for one of their players, or be used as an Apothecary."
+  },
+  {
+    "name": "RIOTOUS ROOKIES",
+    "type": "Common",
+    "qtyRange": "0-1",
+    "maxQty": 1,
+    "costPerUnit": 150000,
+    "teamRestriction": "Low Cost Linemen",
+    "description": "Coaches can hire fans as temporary Journeymen. After bringing the player count to 11, a team with Riotous Rookies gains an additional 2D3+1 Journeymen for the game. These temporary players are treated as regular Journeymen but leave the team at the end of the game unless hired."
+  },
+  {
+    "name": "MORTUARY ASSISTANT",
+    "type": "Common",
+    "qtyRange": "0-1",
+    "maxQty": 1,
+    "costPerUnit": 100000,
+    "teamRestriction": "Masters of Undeath",
+    "description": "Necromancers often use mortuary assistants for their work. Once per game, a team with a Mortuary Assistant can re-roll a failed Regeneration Roll for one of their players."
+  }
+]

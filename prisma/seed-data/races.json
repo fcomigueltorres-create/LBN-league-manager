@@ -1,0 +1,236 @@
+[
+  {
+    "name": "Amazon",
+    "leaguesText": "Superliga Lustriana",
+    "specialRules": [],
+    "rerollCost": 60000
+  },
+  {
+    "name": "Altos Elfos (High Elf)",
+    "leaguesText": "Ligas de los Reinos Élficos",
+    "specialRules": [],
+    "rerollCost": 50000
+  },
+  {
+    "name": "Black Orc",
+    "leaguesText": "Reyerta en las Yermas",
+    "specialRules": [
+      "Brutos brutales",
+      "Sobornos y corrupción"
+    ],
+    "rerollCost": 60000
+  },
+  {
+    "name": "Bretonnian",
+    "leaguesText": "Clásica del Viejo Mundo",
+    "specialRules": [],
+    "rerollCost": 60000
+  },
+  {
+    "name": "Chaos Chosen",
+    "leaguesText": "Competición del Caos",
+    "specialRules": [
+      "Elegidos de... (Elegir cualquiera)"
+    ],
+    "rerollCost": 50000
+  },
+  {
+    "name": "Chaos Dwarf",
+    "leaguesText": "Reyerta en las Yermas o Competición del Caos",
+    "specialRules": [
+      "Elegidos de Hashut"
+    ],
+    "rerollCost": 70000
+  },
+  {
+    "name": "Chaos Renegade",
+    "leaguesText": "Competición del Caos",
+    "specialRules": [
+      "Elegidos de... (Khorne",
+      "Nurgle",
+      "Slaanesh",
+      "Tzeentch o Caos Absoluto)"
+    ],
+    "rerollCost": 70000
+  },
+  {
+    "name": "Dark Elf",
+    "leaguesText": "Liga de los Reinos Elves",
+    "specialRules": [],
+    "rerollCost": 50000
+  },
+  {
+    "name": "Dwarf",
+    "leaguesText": "Superliga del Fin del Mundo",
+    "specialRules": [
+      "Brutos brutales",
+      "Sobornos y corrupción"
+    ],
+    "rerollCost": 60000
+  },
+  {
+    "name": "Elven Union",
+    "leaguesText": "Liga de los Reinos Elves",
+    "specialRules": [],
+    "rerollCost": 50000
+  },
+  {
+    "name": "Gnome",
+    "leaguesText": "Copa Dedal Halfling o Liga de los Bosques",
+    "specialRules": [],
+    "rerollCost": 50000
+  },
+  {
+    "name": "Goblin",
+    "leaguesText": "Reyerta en las Yermas o Reto del Inframundo",
+    "specialRules": [
+      "Sobornos y corrupción"
+    ],
+    "rerollCost": 60000
+  },
+  {
+    "name": "Halfling",
+    "leaguesText": "Copa Dedal Halfling o Liga de los Bosques",
+    "specialRules": [],
+    "rerollCost": 60000
+  },
+  {
+    "name": "Human",
+    "leaguesText": "Clásica del Viejo Mundo",
+    "specialRules": [
+      "Capitán del equipo"
+    ],
+    "rerollCost": 50000
+  },
+  {
+    "name": "Imperial Nobility",
+    "leaguesText": "Clásica del Viejo Mundo",
+    "specialRules": [],
+    "rerollCost": 60000
+  },
+  {
+    "name": "Khorne",
+    "leaguesText": "Competición del Caos",
+    "specialRules": [
+      "Brutos brutales",
+      "Elegidos de Khorne"
+    ],
+    "rerollCost": 60000
+  },
+  {
+    "name": "Lizardman",
+    "leaguesText": "Superliga Lustriana",
+    "specialRules": [],
+    "rerollCost": 70000
+  },
+  {
+    "name": "Necromantic Horror",
+    "leaguesText": "Selectiva de Sylvania",
+    "specialRules": [
+      "Señores de los No Muertos"
+    ],
+    "rerollCost": 70000
+  },
+  {
+    "name": "Norse",
+    "leaguesText": "Clásica del Viejo Mundo o Competición del Caos",
+    "specialRules": [
+      "Si elige Competición del Caos",
+      "gana Elegidos de Khorne"
+    ],
+    "rerollCost": 60000
+  },
+  {
+    "name": "Nurgle",
+    "leaguesText": "Competición del Caos",
+    "specialRules": [
+      "Brutos brutales",
+      "Elegidos de Nurgle"
+    ],
+    "rerollCost": 60000
+  },
+  {
+    "name": "Ogre",
+    "leaguesText": "Reyerta en las Yermas o Superliga del Fin del Mundo",
+    "specialRules": [
+      "Brutos brutales",
+      "Líneas prescindibles"
+    ],
+    "rerollCost": 70000
+  },
+  {
+    "name": "Old World Alliance",
+    "leaguesText": "Clásica del Viejo Mundo",
+    "specialRules": [],
+    "rerollCost": 70000
+  },
+  {
+    "name": "Orc",
+    "leaguesText": "Reyerta en las Yermas",
+    "specialRules": [
+      "Brutos brutales",
+      "Capitán del equipo"
+    ],
+    "rerollCost": 60000
+  },
+  {
+    "name": "Shambling Undead",
+    "leaguesText": "Selectiva de Sylvania",
+    "specialRules": [
+      "Señores de los No Muertos"
+    ],
+    "rerollCost": 70000
+  },
+  {
+    "name": "Skaven",
+    "leaguesText": "Reto del Inframundo",
+    "specialRules": [],
+    "rerollCost": 50000
+  },
+  {
+    "name": "Slann",
+    "leaguesText": "Superliga Lustriana",
+    "specialRules": [],
+    "rerollCost": 50000
+  },
+  {
+    "name": "Snotling",
+    "leaguesText": "Reto del Inframundo",
+    "specialRules": [
+      "Colar jugadores",
+      "Líneas prescindibles",
+      "Sobornos y corrupción"
+    ],
+    "rerollCost": 70000
+  },
+  {
+    "name": "Tomb Kings",
+    "leaguesText": "Selectiva de Sylvania",
+    "specialRules": [
+      "Señores de los No Muertos"
+    ],
+    "rerollCost": 60000
+  },
+  {
+    "name": "Underworld Denizens",
+    "leaguesText": "Reto del Inframundo",
+    "specialRules": [
+      "Sobornos y corrupción"
+    ],
+    "rerollCost": 70000
+  },
+  {
+    "name": "Vampire",
+    "leaguesText": "Selectiva de Sylvania",
+    "specialRules": [
+      "Señores de los No Muertos"
+    ],
+    "rerollCost": 60000
+  },
+  {
+    "name": "Wood Elf",
+    "leaguesText": "Liga de los Reinos Elves o Liga de los Bosques",
+    "specialRules": [],
+    "rerollCost": 50000
+  }
+]

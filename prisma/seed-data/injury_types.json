@@ -1,0 +1,37 @@
+[
+  {
+    "rollRangeLow": 1,
+    "rollRangeHigh": 8,
+    "name": "Badly Hurt",
+    "effect": "Player misses rest of match. No long-term effects.",
+    "outcome": "BADLY_HURT"
+  },
+  {
+    "rollRangeLow": 9,
+    "rollRangeHigh": 10,
+    "name": "Seriously Hurt (MNG)",
+    "effect": "Player must miss next game.",
+    "outcome": "SERIOUSLY_HURT"
+  },
+  {
+    "rollRangeLow": 11,
+    "rollRangeHigh": 12,
+    "name": "Serious Injury",
+    "effect": "Niggling Injury (+1 to future injury rolls). Miss next game.",
+    "outcome": "SERIOUS_INJURY"
+  },
+  {
+    "rollRangeLow": 13,
+    "rollRangeHigh": 14,
+    "name": "Lasting Injury",
+    "effect": "Miss next game. Permanent stat reduction: -1 AV (1-2), -1 MA (3), -1 PA (4), -1 AG (5), -1 ST (6)",
+    "outcome": "LASTING_INJURY"
+  },
+  {
+    "rollRangeLow": 15,
+    "rollRangeHigh": 16,
+    "name": "Dead",
+    "effect": "Player killed. Permanently removed from roster.",
+    "outcome": "DEAD"
+  }
+]
