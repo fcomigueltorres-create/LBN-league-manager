@@ -1,0 +1,544 @@
+// Blood Bowl League Manager - Prisma schema
+
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+// ---------------------------------------------------------------------------
+// Enums
+// ---------------------------------------------------------------------------
+
+enum Role {
+  ADMIN
+  MANAGER
+  ASSISTANT_COACH
+  SPECTATOR
+}
+
+enum LeagueStatus {
+  SETUP
+  ACTIVE
+  COMPLETE
+}
+
+enum LeagueSystem {
+  ROUND_ROBIN
+  KNOCKOUT
+  SWISS
+  FREE_MATCH
+}
+
+enum MatchFormat {
+  LEAGUE
+  PLAYOFF
+  CUP
+}
+
+enum MatchStatus {
+  SCHEDULED
+  COMPLETED
+}
+
+enum MatchOutcome {
+  WIN
+  DRAW
+  LOSS
+}
+
+enum PlayerStatus {
+  ACTIVE
+  MISSING_NEXT_GAME
+  PERMANENT_INJURY
+  RETIRED
+  DEAD
+}
+
+enum ActionType {
+  TOUCHDOWN
+  INTERCEPTION
+  CASUALTY
+  BHE
+}
+
+enum TransactionType {
+  WINNINGS
+  INDUCEMENT
+  STAFF
+  PLAYER
+  OTHER
+}
+
+enum ImprovementType {
+  SKILL
+  STAT
+}
+
+enum SkillCategory {
+  GENERAL
+  AGILITY
+  STRENGTH
+  PASSING
+  MUTATION
+  DEVIOUS
+  TRAITS
+}
+
+enum PositionAccess {
+  PRIMARY
+  SECONDARY
+  NONE
+}
+
+enum SkillSource {
+  INNATE
+  PURCHASED
+}
+
+enum InjuryOutcome {
+  BADLY_HURT
+  SERIOUSLY_HURT
+  SERIOUS_INJURY
+  LASTING_INJURY
+  DEAD
+}
+
+enum MatchReportStatus {
+  LIVE
+  EDITED
+}
+
+enum AuditAction {
+  CREATE
+  UPDATE
+  DELETE
+  ROLLBACK
+}
+
+// ---------------------------------------------------------------------------
+// Auth / Users
+// ---------------------------------------------------------------------------
+
+model User {
+  id           String   @id @default(cuid())
+  email        String   @unique
+  passwordHash String
+  name         String
+  role         Role     @default(SPECTATOR)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  managedTeams        Team[]               @relation("TeamManager")
+  assistantCoachOf     TeamAssistantCoach[]
+  matchReportsAuthored MatchReport[]        @relation("MatchReportSubmitter")
+  auditLogs            AuditLog[]           @relation("AuditLogUser")
+
+  @@index([role])
+}
+
+// ---------------------------------------------------------------------------
+// Reference / seed data
+// ---------------------------------------------------------------------------
+
+model Race {
+  id            String   @id @default(cuid())
+  name          String   @unique
+  rerollCost    Int
+  specialRules  String[]
+  leaguesText   String?
+  createdAt     DateTime @default(now())
+}
+
+model Position {
+  id            String         @id @default(cuid())
+  raceTeamName  String
+  race          String
+  name          String
+  type          String
+  ma            Int
+  st            Int
+  ag            Int
+  pa            Int?
+  av            Int
+  cost          Int
+  maxQty        Int?
+  accessGeneral  PositionAccess @default(NONE)
+  accessAgility  PositionAccess @default(NONE)
+  accessStrength PositionAccess @default(NONE)
+  accessPassing  PositionAccess @default(NONE)
+  accessDevious  PositionAccess @default(NONE)
+  accessMutation PositionAccess @default(NONE)
+  innateSkills  String[]
+  createdAt     DateTime       @default(now())
+
+  players Player[]
+
+  @@unique([raceTeamName, name])
+  @@index([race])
+}
+
+model Skill {
+  id          String        @id @default(cuid())
+  name        String        @unique
+  category    SkillCategory
+  description String?
+
+  playerSkills       PlayerSkill[]
+  playerImprovements PlayerImprovement[]
+}
+
+model StarPlayer {
+  id              String   @id @default(cuid())
+  name            String   @unique
+  ma              Int
+  st              Int
+  ag              Int
+  pa              Int?
+  av              Int
+  teamRestriction String
+  skills          String[]
+  specialRuleText String?
+  cost            Int
+  playsFor        String?
+}
+
+model Inducement {
+  id              String   @id @default(cuid())
+  name            String   @unique
+  type            String
+  qtyRange        String
+  maxQty          Int
+  costPerUnit     Int
+  teamRestriction String
+  description     String
+
+  leagueSettings LeagueInducement[]
+  usages         InducementUsage[]
+}
+
+model InjuryType {
+  id            String        @id @default(cuid())
+  rollRangeLow  Int
+  rollRangeHigh Int
+  name          String
+  effect        String
+  outcome       InjuryOutcome
+
+  @@unique([rollRangeLow, rollRangeHigh])
+}
+
+model SpecialRule {
+  id          String  @id @default(cuid())
+  name        String  @unique
+  description String?
+}
+
+// ---------------------------------------------------------------------------
+// League / Team / Player
+// ---------------------------------------------------------------------------
+
+model League {
+  id               String       @id @default(cuid())
+  name             String
+  season           String
+  status           LeagueStatus @default(SETUP)
+  racesAvailable   String[]
+  teamBudget       Int
+  scoringWin       Int          @default(3)
+  scoringDraw      Int          @default(1)
+  scoringLoss      Int          @default(0)
+  tiebreakers      String[]
+  leagueSystem     LeagueSystem @default(FREE_MATCH)
+  mvpRules         String       @default("")
+  playoffPositions Int?
+  specialRules     String[]
+  createdAt        DateTime     @default(now())
+  updatedAt        DateTime     @updatedAt
+
+  teams               Team[]
+  matches              Match[]
+  inducementSettings   LeagueInducement[]
+
+  @@index([status])
+}
+
+model LeagueInducement {
+  id           String @id @default(cuid())
+  leagueId     String
+  inducementId String
+  qtyLimit     Int
+
+  league     League     @relation(fields: [leagueId], references: [id], onDelete: Cascade)
+  inducement Inducement @relation(fields: [inducementId], references: [id], onDelete: Cascade)
+
+  @@unique([leagueId, inducementId])
+}
+
+model Team {
+  id               String   @id @default(cuid())
+  leagueId         String
+  managerId        String
+  name             String
+  race             String
+  variant          String?
+  treasuryBalance  Int
+  wins             Int      @default(0)
+  draws            Int      @default(0)
+  losses           Int      @default(0)
+  points           Int      @default(0)
+  rerolls          Int      @default(0)
+  assistantCoaches Int      @default(0)
+  hasApothecary    Boolean  @default(false)
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @updatedAt
+
+  league  League @relation(fields: [leagueId], references: [id], onDelete: Cascade)
+  manager User   @relation("TeamManager", fields: [managerId], references: [id])
+
+  players             Player[]
+  transactions        TreasuryTransaction[]
+  homeMatches          Match[]               @relation("HomeTeam")
+  awayMatches          Match[]               @relation("AwayTeam")
+  assistantCoachUsers TeamAssistantCoach[]
+  inducementUsages     InducementUsage[]
+  playerActionEntries PlayerActionEntry[]
+
+  @@index([leagueId])
+  @@index([managerId])
+}
+
+model TeamAssistantCoach {
+  id     String @id @default(cuid())
+  teamId String
+  userId String
+
+  team Team @relation(fields: [teamId], references: [id], onDelete: Cascade)
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([teamId, userId])
+}
+
+model TreasuryTransaction {
+  id          String          @id @default(cuid())
+  teamId      String
+  type        TransactionType
+  amount      Int
+  description String
+  matchId     String?
+  createdAt   DateTime        @default(now())
+
+  team  Team   @relation(fields: [teamId], references: [id], onDelete: Cascade)
+  match Match? @relation(fields: [matchId], references: [id])
+
+  @@index([teamId])
+}
+
+model Player {
+  id                    String       @id @default(cuid())
+  teamId                String
+  positionId            String
+  name                  String
+  maCurrent             Int
+  stCurrent             Int
+  agCurrent             Int
+  paCurrent             Int?
+  avCurrent             Int
+  sppEarned             Int          @default(0)
+  sppExpended           Int          @default(0)
+  status                PlayerStatus @default(ACTIVE)
+  gamesPlayed           Int          @default(0)
+  touchdowns            Int          @default(0)
+  casualtiesCaused      Int          @default(0)
+  interceptions         Int          @default(0)
+  missingGamesRemaining Int          @default(0)
+  nigglingInjuries      Int          @default(0)
+  createdAt             DateTime     @default(now())
+  updatedAt             DateTime     @updatedAt
+
+  team     Team     @relation(fields: [teamId], references: [id], onDelete: Cascade)
+  position Position @relation(fields: [positionId], references: [id])
+
+  skills              PlayerSkill[]
+  improvements        PlayerImprovement[]
+  injuries            Injury[]
+  careerEvents        CareerEvent[]
+  sppAwards           SppAward[]
+  playerActionEntries PlayerActionEntry[]
+
+  @@index([teamId])
+}
+
+model PlayerSkill {
+  id         String      @id @default(cuid())
+  playerId   String
+  skillId    String
+  source     SkillSource
+  acquiredAt DateTime    @default(now())
+
+  player Player @relation(fields: [playerId], references: [id], onDelete: Cascade)
+  skill  Skill  @relation(fields: [skillId], references: [id])
+
+  @@unique([playerId, skillId])
+}
+
+model PlayerImprovement {
+  id        String          @id @default(cuid())
+  playerId  String
+  type      ImprovementType
+  skillId   String?
+  stat      String?
+  cost      Int
+  createdAt DateTime        @default(now())
+
+  player Player @relation(fields: [playerId], references: [id], onDelete: Cascade)
+  skill  Skill? @relation(fields: [skillId], references: [id])
+}
+
+model Injury {
+  id                  String        @id @default(cuid())
+  playerId            String
+  matchId             String?
+  d16Roll             Int
+  outcome             InjuryOutcome
+  permanentEffectStat String?
+  createdAt           DateTime      @default(now())
+
+  player Player @relation(fields: [playerId], references: [id], onDelete: Cascade)
+  match  Match? @relation(fields: [matchId], references: [id])
+
+  @@index([playerId])
+}
+
+model CareerEvent {
+  id          String   @id @default(cuid())
+  playerId    String
+  matchId     String?
+  action      String
+  date        DateTime @default(now())
+  description String?
+
+  player Player @relation(fields: [playerId], references: [id], onDelete: Cascade)
+  match  Match? @relation(fields: [matchId], references: [id])
+
+  @@index([playerId])
+}
+
+// ---------------------------------------------------------------------------
+// Matches / Match Reports
+// ---------------------------------------------------------------------------
+
+model Match {
+  id                          String       @id @default(cuid())
+  leagueId                    String
+  homeTeamId                  String
+  awayTeamId                  String
+  round                       Int?
+  scheduledDate               DateTime?
+  format                      MatchFormat  @default(LEAGUE)
+  status                      MatchStatus  @default(SCHEDULED)
+  homeScore                   Int?
+  awayScore                   Int?
+  homeResult                  MatchOutcome?
+  awayResult                  MatchOutcome?
+  starPlayerNomineeTeamId     String?
+  starPlayerNomineePlayerId   String?
+  createdAt                   DateTime     @default(now())
+  updatedAt                   DateTime     @updatedAt
+
+  league   League @relation(fields: [leagueId], references: [id], onDelete: Cascade)
+  homeTeam Team   @relation("HomeTeam", fields: [homeTeamId], references: [id])
+  awayTeam Team   @relation("AwayTeam", fields: [awayTeamId], references: [id])
+
+  matchReport          MatchReport?
+  treasuryTransactions TreasuryTransaction[]
+  injuries             Injury[]
+  careerEvents         CareerEvent[]
+  inducementUsages     InducementUsage[]
+
+  @@index([leagueId])
+  @@index([homeTeamId])
+  @@index([awayTeamId])
+}
+
+model InducementUsage {
+  id           String @id @default(cuid())
+  matchId      String
+  teamId       String
+  inducementId String
+  qty          Int
+  totalCost    Int
+
+  match      Match      @relation(fields: [matchId], references: [id], onDelete: Cascade)
+  team       Team       @relation(fields: [teamId], references: [id])
+  inducement Inducement @relation(fields: [inducementId], references: [id])
+
+  @@index([matchId])
+}
+
+model MatchReport {
+  id              String            @id @default(cuid())
+  matchId         String            @unique
+  submittedById   String
+  status          MatchReportStatus @default(LIVE)
+  createdAt       DateTime          @default(now())
+  updatedAt       DateTime          @updatedAt
+
+  match       Match @relation(fields: [matchId], references: [id], onDelete: Cascade)
+  submittedBy User  @relation("MatchReportSubmitter", fields: [submittedById], references: [id])
+
+  playerActions PlayerActionEntry[]
+  sppAwards     SppAward[]
+}
+
+model PlayerActionEntry {
+  id            String     @id @default(cuid())
+  matchReportId String
+  playerId      String
+  teamId        String
+  action        ActionType
+  count         Int        @default(1)
+
+  matchReport MatchReport @relation(fields: [matchReportId], references: [id], onDelete: Cascade)
+  player      Player      @relation(fields: [playerId], references: [id])
+  team        Team        @relation(fields: [teamId], references: [id])
+
+  @@index([matchReportId])
+}
+
+model SppAward {
+  id            String @id @default(cuid())
+  matchReportId String
+  playerId      String
+  amount        Int
+  reason        String
+
+  matchReport MatchReport @relation(fields: [matchReportId], references: [id], onDelete: Cascade)
+  player      Player      @relation(fields: [playerId], references: [id])
+
+  @@index([matchReportId])
+}
+
+// ---------------------------------------------------------------------------
+// Audit trail
+// ---------------------------------------------------------------------------
+
+model AuditLog {
+  id         String      @id @default(cuid())
+  timestamp  DateTime    @default(now())
+  userId     String?
+  entityType String
+  entityId   String
+  action     AuditAction
+  oldValue   Json?
+  newValue   Json?
+  reason     String?
+
+  user User? @relation("AuditLogUser", fields: [userId], references: [id])
+
+  @@index([entityType, entityId])
+  @@index([timestamp])
+}

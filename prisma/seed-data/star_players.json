@@ -1,0 +1,1380 @@
+[
+  {
+    "name": "Akhorne the Squirrel",
+    "ma": 7,
+    "st": 1,
+    "ag": 2,
+    "pa": null,
+    "av": 6,
+    "teamRestriction": "Squirrel, Blitzer",
+    "skills": [
+      "Claws",
+      "Dauntless",
+      "Dodge",
+      "Frenzy",
+      "Jump Up",
+      "Loner (4+)",
+      "No Ball",
+      "Sidestep",
+      "Stunty",
+      "Titchy"
+    ],
+    "specialRuleText": "Blind Rage: Akhorne may choose to re-roll the D6 when rolling for the Dauntless skill",
+    "cost": 80000,
+    "playsFor": "Cualquier equipo"
+  },
+  {
+    "name": "Anqi Panqi",
+    "ma": 7,
+    "st": 4,
+    "ag": 5,
+    "pa": 6,
+    "av": 10,
+    "teamRestriction": "Lizardman, Blocker",
+    "skills": [
+      "Block",
+      "Grab",
+      "Loner (4+)",
+      "Stand Firm",
+      "Unsteady"
+    ],
+    "specialRuleText": "Savage Blow: Once per game, when Arqi performs a Block action against an opposition player, he may choose to re-roll any number of the Block dice.",
+    "cost": 190000,
+    "playsFor": "Lustrian Superleague"
+  },
+  {
+    "name": "Barik Farblast",
+    "ma": 6,
+    "st": 3,
+    "ag": 4,
+    "pa": 3,
+    "av": 9,
+    "teamRestriction": "Dwarf, Thrower",
+    "skills": [
+      "Hail Mary Pass",
+      "Loner (4+)",
+      "Pass",
+      "Secret Weapon",
+      "Cannoneer",
+      "Sure Hands",
+      "Thick Skull"
+    ],
+    "specialRuleText": "Blast it!: Whenever Barik makes a Hail Mary Pass, he may re-roll any scatter results for determining where the ball lands, and any friendly player attempting to catch the ball gains an additional +1 modifier to the roll.",
+    "cost": 80000,
+    "playsFor": "Old World Classic o Worlds Edge Superleague"
+  },
+  {
+    "name": "Bilerot Vomiflesh",
+    "ma": 4,
+    "st": 5,
+    "ag": 4,
+    "pa": 6,
+    "av": 10,
+    "teamRestriction": "Human, Blocker",
+    "skills": [
+      "Dirty Player",
+      "Disturbing Presence",
+      "Foul Apperance",
+      "Lone Fouler",
+      "Loner (4+)",
+      "Regeneration",
+      "Unsteady"
+    ],
+    "specialRuleText": "Putrid Regurgitation: Once per half, Bilerot may use the Projectile Vomit Special action. This may still be used even if Bilerot has already perform a Block action this turn.",
+    "cost": 180000,
+    "playsFor": "Elegidos de Nurgle"
+  },
+  {
+    "name": "Boa Kon'ssstriktr",
+    "ma": 6,
+    "st": 3,
+    "ag": 3,
+    "pa": 4,
+    "av": 9,
+    "teamRestriction": "Snakeman, Runner",
+    "skills": [
+      "Dodge",
+      "Hypnotic Gaze",
+      "Loner (4+)",
+      "Prehensile Tale",
+      "Safe Pair of Hands",
+      "Sidestep"
+    ],
+    "specialRuleText": "Look Into My Eyes: Once per game, if Boa starts his activation Marking an opposition player with the ball, he may roll a D6. on a 1, nothing happens. On a 2+, the opposition player loses possesion of the ball, Boa immediately gains possesion of the ball, and Boa's activation immediately ends.",
+    "cost": 180000,
+    "playsFor": "Lustrian Superleague"
+  },
+  {
+    "name": "Bomber Dribblesnot",
+    "ma": 6,
+    "st": 2,
+    "ag": 3,
+    "pa": 3,
+    "av": 8,
+    "teamRestriction": "Goblin, Special",
+    "skills": [
+      "Accurate",
+      "Bombardier",
+      "Dodge",
+      "Loner (4+)",
+      "Right Stuff",
+      "Secret Weapon",
+      "Stunty"
+    ],
+    "specialRuleText": "Kaboom!: Once per game, if an opposition player catches a Bomb thrown by Bomber, you can choose to have it explode immediately rather than rolling to see if the player can throw it again.",
+    "cost": 80000,
+    "playsFor": "Underworld Challenge o Reyerta en las Yermas"
+  },
+  {
+    "name": "Bryce 'the Slice' Cambuel",
+    "ma": 5,
+    "st": 3,
+    "ag": 4,
+    "pa": null,
+    "av": 9,
+    "teamRestriction": "x",
+    "skills": [
+      "Chainsaw",
+      "Loner (4+)",
+      "Regeneration",
+      "Secret Weapon",
+      "Stand Firm",
+      "Thick Skull"
+    ],
+    "specialRuleText": "Ghostly Flames: Once por half, when Bryce makes the Chainsaw Attack Special action as part of a Blitz action, he may add +4 to the Armour roll against the opponent rather than +3",
+    "cost": 130000,
+    "playsFor": null
+  },
+  {
+    "name": "Captain' Karina Von Riesz",
+    "ma": 7,
+    "st": 4,
+    "ag": 2,
+    "pa": 4,
+    "av": 9,
+    "teamRestriction": "Vampire, Runner",
+    "skills": [
+      "Bloodlust (2+)",
+      "Dodge",
+      "Hypnotic Gaze",
+      "Jump Up",
+      "Loner (4+)",
+      "Regeneration"
+    ],
+    "specialRuleText": "Tasty Morse!: Once per game, when Karina fails a Bloodlust roll, she may choose to bite an opposition player with a ST a 3 or lower as if they were a Thrall Lineman team-mate. Karina may not bite Star Player with this special rule.",
+    "cost": 230000,
+    "playsFor": "Selectiva de Sylvania"
+  },
+  {
+    "name": "Cindy Piewhistle",
+    "ma": 5,
+    "st": 2,
+    "ag": 3,
+    "pa": 3,
+    "av": 7,
+    "teamRestriction": "Halfling, Special",
+    "skills": [
+      "Accurate",
+      "Bombardier",
+      "Dodge",
+      "Loner (4+)",
+      "Secret Weapon",
+      "Stunty"
+    ],
+    "specialRuleText": "All You Can Eat: Once per game, Cindy may perform two Throw Bomb Special actions rather than one; though she must commit to doing so before making the first action. If she does, immediately after performing the second Throw Bomb Special action roll a D6. On a 1-3 Cindy is immediately Sent Off.",
+    "cost": 100000,
+    "playsFor": "Copa Dedal Halfling o Old World Classic"
+  },
+  {
+    "name": "Count Luthor Von Drakenborg",
+    "ma": 6,
+    "st": 5,
+    "ag": 2,
+    "pa": 3,
+    "av": 10,
+    "teamRestriction": "Vampire, Blocker",
+    "skills": [
+      "Block",
+      "Hypnotic Gaze",
+      "Loner (4+)",
+      "Regeneration",
+      "Sidestep"
+    ],
+    "specialRuleText": "Star of the Show: Once per game, when Count Luthor scores a touchdown his controlling coach may gain one team re-roll. If this re-roll has not been used by the end of the drive, it is lost.",
+    "cost": 300000,
+    "playsFor": "Selectiva de Sylvania"
+  },
+  {
+    "name": "Crumbleberry",
+    "ma": 5,
+    "st": 2,
+    "ag": 3,
+    "pa": 6,
+    "av": 7,
+    "teamRestriction": "Halfling, Lineman",
+    "skills": [
+      "Dodge",
+      "Loner (4+)",
+      "Right Stuff",
+      "Stunty",
+      "Sure Hands"
+    ],
+    "specialRuleText": "I’ll Carry You: Grak & Grumbleberry must be hired as a pair. Additional, whilst Crumleberry is being carried by Grak, Grak gains the Break Tackle and Dodge Skills.",
+    "cost": 0,
+    "playsFor": "Cualquier equipo (debe contratarse con Grak)"
+  },
+  {
+    "name": "Deeproot Strongbranch",
+    "ma": 2,
+    "st": 7,
+    "ag": 5,
+    "pa": 4,
+    "av": 11,
+    "teamRestriction": "Treeman, Big Guy",
+    "skills": [
+      "Block",
+      "Bullseye",
+      "Loner (4+)",
+      "Mighty Blow (+2)",
+      "Stand Firm",
+      "Strong Arm",
+      "Thick Skull",
+      "Throw Team-mate",
+      "Timmm-ber!"
+    ],
+    "specialRuleText": "Reliable: If Deeproot fumbles a Throw Team-mate action, the player that was to be thrown will bounce as normal but will automatically land safely",
+    "cost": 280000,
+    "playsFor": "Liga de los Bosques"
+  },
+  {
+    "name": "Dribl",
+    "ma": 8,
+    "st": 2,
+    "ag": 3,
+    "pa": 4,
+    "av": 8,
+    "teamRestriction": "Skink, Special",
+    "skills": [
+      "Dirty Player",
+      "Dodge",
+      "Loner (4+)",
+      "Quick Foul",
+      "Sidestep",
+      "Sneaky Git",
+      "Stunty"
+    ],
+    "specialRuleText": "A Sneaky Pair: Dribl & Drull must be hired as a pair and count as two Star Players. Additionally, whenever Dribl or Drull perform either a Stab or Foul action against an opposition player marked by both Dribl & Drull, they may apply a +1 modifier to the roll.",
+    "cost": 230000,
+    "playsFor": "Lustrian Superleague (debe contratarse con Drull)"
+  },
+  {
+    "name": "Drull",
+    "ma": 8,
+    "st": 2,
+    "ag": 3,
+    "pa": 4,
+    "av": 8,
+    "teamRestriction": "Skink, Special",
+    "skills": [
+      "Dodge",
+      "Loner (4+)",
+      "Sidestep",
+      "Stab",
+      "Stunty"
+    ],
+    "specialRuleText": "A Sneaky Pair: Dribl & Drull must be hired as a pair and count as two Star Players. Additionally, whenever Dribl or Drull perform either a Stab or Foul action against an opposition player marked by both Dribl & Drull, they may apply a +1 modifier to the roll.",
+    "cost": 0,
+    "playsFor": "Lustrian Superleague (debe contratarse con Dribl)"
+  },
+  {
+    "name": "Eldril Sidewinder",
+    "ma": 8,
+    "st": 3,
+    "ag": 2,
+    "pa": 3,
+    "av": 8,
+    "teamRestriction": "Elf, Catcher",
+    "skills": [
+      "Catch",
+      "Dodge",
+      "Hypnotic Gaze",
+      "Loner (4+)",
+      "Nerves of Steel",
+      "On the Ball"
+    ],
+    "specialRuleText": "Mesmerizing Dance: Once per half, Eldril may re-roll the dice when performing a Hypnotic Gaze Special Action.",
+    "cost": 220000,
+    "playsFor": "Liga de los Reinos Elfos"
+  },
+  {
+    "name": "Estelle la Veneaux",
+    "ma": 6,
+    "st": 3,
+    "ag": 3,
+    "pa": 4,
+    "av": 8,
+    "teamRestriction": "Human, Lineman",
+    "skills": [
+      "Disturbing Presence",
+      "Dodge",
+      "Guard",
+      "Loner (4+)",
+      "Sidestep"
+    ],
+    "specialRuleText": "Baleful Hex: Once per game, at the beggining of Estelle's activation, choose an opposition player within five squares and roll a D6. On a 2+, the selected player becomes Distracted and cannot be activated during their team’s next Turn.",
+    "cost": 190000,
+    "playsFor": "Lustrian Superleague"
+  },
+  {
+    "name": "Frank 'n' Stein",
+    "ma": 4,
+    "st": 5,
+    "ag": 4,
+    "pa": null,
+    "av": 10,
+    "teamRestriction": "x",
+    "skills": [
+      "Break Tackle",
+      "Loner (4+)",
+      "Mighty Blow",
+      "Regeneration",
+      "Stand Firm",
+      "Thick Skull"
+    ],
+    "specialRuleText": "Brutal Block: Once per game, when Frank 'n' Stein makes an Injury roll against an opponent as a result of a Block action, he may choose to add an additional +1 modifierto the Injury roll. This modifier may be applied after the roll has been made.",
+    "cost": 250000,
+    "playsFor": null
+  },
+  {
+    "name": "Fungus the Loon",
+    "ma": 4,
+    "st": 7,
+    "ag": 3,
+    "pa": null,
+    "av": 8,
+    "teamRestriction": "Goblin, Special",
+    "skills": [
+      "Ball & Chain",
+      "Mighty Blow",
+      "Loner (4+)",
+      "No Hands",
+      "Secret Weapon",
+      "Stunty"
+    ],
+    "specialRuleText": "Whirling Dervish: Once per activation, Fungus may re-roll the D6 when determining which direction he moves in.",
+    "cost": 80000,
+    "playsFor": "Underworld Challenge o Reyerta en las Yermas"
+  },
+  {
+    "name": "Glart Smashrip",
+    "ma": 5,
+    "st": 4,
+    "ag": 4,
+    "pa": null,
+    "av": 9,
+    "teamRestriction": "Skaven, Blocker",
+    "skills": [
+      "Block",
+      "Claw",
+      "Grab",
+      "Juggernaut",
+      "Loner (4+)",
+      "Stand Firm"
+    ],
+    "specialRuleText": "Frenzied Rush: Once per game, when Glart performs a Blitz action, he may gain the Frenzy skill. You must declare this special rule is being used when Glart is activated. Glart may not use the Grab skill during a turn in which he uses this special rule",
+    "cost": 175000,
+    "playsFor": "Reto del Inframundo"
+  },
+  {
+    "name": "Gloriel Summerbloom",
+    "ma": 7,
+    "st": 2,
+    "ag": 2,
+    "pa": 2,
+    "av": 8,
+    "teamRestriction": "Elf, Thrower",
+    "skills": [
+      "Accurate",
+      "Dodge",
+      "Loner (3+)",
+      "Pass",
+      "Side Step",
+      "Sure Hands"
+    ],
+    "specialRuleText": "Shot to Nothing: Once per game, when Gloriel performs a Pass action, she may gain the Hail Mary Pass skill. You must declare this special rule is being used when Gloriel is activated",
+    "cost": 150000,
+    "playsFor": "Liga de los Reinos Elfos"
+  },
+  {
+    "name": "Glotl Stop",
+    "ma": 6,
+    "st": 6,
+    "ag": 5,
+    "pa": null,
+    "av": 10,
+    "teamRestriction": "Lizardman, Big Guy",
+    "skills": [
+      "Animal Savagery",
+      "Frenzy",
+      "Loner (4+)",
+      "Migthy Blow",
+      "Prehensile Tail",
+      "Stand Firm",
+      "Thick Skull"
+    ],
+    "specialRuleText": "Primal Savagery: Once por game, when Glotl fails an Animal Savagery roll, it may lash out at an opposition player rather than a team-mate.",
+    "cost": 260000,
+    "playsFor": "Superliga Lustriana"
+  },
+  {
+    "name": "Grak",
+    "ma": 5,
+    "st": 5,
+    "ag": 4,
+    "pa": 4,
+    "av": 10,
+    "teamRestriction": "Ogre, Big Guy",
+    "skills": [
+      "Bone Head",
+      "Kick Team-mate",
+      "Loner (4+)",
+      "Mighty Blow",
+      "Thick Skull"
+    ],
+    "specialRuleText": "I’ll Carry You: Grak & Grumbleberry must be hired as a pair. Additionally, once per half, if Grak begins his activation adjacent to Crumbleberry he may pick up Crumbleberry; temporarily remove Crumbleberry from the pitch. At the end of Grak’s activation, place Crumelerry in an unoccupied square adjacent to Grak.",
+    "cost": 250000,
+    "playsFor": "Cualquier equipo (debe contratarse con Crumbleberry)"
+  },
+  {
+    "name": "Grashnak Blackhoof",
+    "ma": 6,
+    "st": 6,
+    "ag": 4,
+    "pa": 6,
+    "av": 9,
+    "teamRestriction": "Minotaur, Big Guy",
+    "skills": [
+      "Fenzy",
+      "Horns",
+      "Loner (4+)",
+      "Mighty Blow",
+      "Thick Skull",
+      "Unchannelled Fury"
+    ],
+    "specialRuleText": "Gored by the Bull: Once per game, when Grashnak performs a Blitz action, Grashnak may roll one additional Block dice against the opposition player, regardless of the opposition player's Strenght, to a maximum of three Block dice. If Grashnak performs a second Block actuion due to the Frenzy skill, this second Black action will also benefit from this rule.",
+    "cost": 240000,
+    "playsFor": "Competición del Caos"
+  },
+  {
+    "name": "Gretchen Wächter",
+    "ma": 7,
+    "st": 3,
+    "ag": 2,
+    "pa": null,
+    "av": 9,
+    "teamRestriction": "Wraith, Undead, Special",
+    "skills": [
+      "Disturbing Presence",
+      "Dodge",
+      "Foul Appearance",
+      "Jump Up",
+      "Loner (4+)",
+      "No Hands",
+      "Regeneration",
+      "Shadowing",
+      "Side Step"
+    ],
+    "specialRuleText": "Incorporeal: Once per game, when Gretchen is activated she can use this special rule. Until the end of her activation, Gretched does not have to make Dodge rolls for leaving a square within an opposition player’s Tackle Zone.",
+    "cost": 180000,
+    "playsFor": "Selectiva de Sylvania"
+  },
+  {
+    "name": "Griff Oberwald",
+    "ma": 7,
+    "st": 4,
+    "ag": 2,
+    "pa": 3,
+    "av": 9,
+    "teamRestriction": "Human, Blitzer",
+    "skills": [
+      "Block",
+      "Dodge",
+      "Fend",
+      "Loner (3+)",
+      "Sprint",
+      "Sure Feet"
+    ],
+    "specialRuleText": "Consummate Professional: Once per game, Griff may apply a +1 modifier to an Agility Test he has made. This modifier may be applied after the roll has been made.",
+    "cost": 300000,
+    "playsFor": "Clásica del Viejo Mundo"
+  },
+  {
+    "name": "Grim Ironjaw",
+    "ma": 5,
+    "st": 4,
+    "ag": 3,
+    "pa": 6,
+    "av": 9,
+    "teamRestriction": "Dwarf, Special",
+    "skills": [
+      "Block",
+      "Dauntless",
+      "Frenzy",
+      "Hatred (Big Guy)",
+      "Loner (4+)",
+      "Multiple Block",
+      "Thick Skull"
+    ],
+    "specialRuleText": "Slayer: Once per game, when an opposition player Big Guy with a Strength characteristic of 5 or more is Knocked Down as the result of a Block action performed by Grim, you may apply an additional +1 modifier to either the Armour roll or Injury roll. This modifier may be applied after the roll has been made.",
+    "cost": 190000,
+    "playsFor": "Superliga del Fin del Mundo"
+  },
+  {
+    "name": "Grombrindal, the White Dwarf",
+    "ma": 5,
+    "st": 3,
+    "ag": 3,
+    "pa": 4,
+    "av": 10,
+    "teamRestriction": "Dwarf, Blocker",
+    "skills": [
+      "Block",
+      "Break Tackle",
+      "Dauntless",
+      "Loner (4+)",
+      "Mighty Blow",
+      "Stand Firm",
+      "Sure Feet",
+      "Thick Skull"
+    ],
+    "specialRuleText": "Wisdom of the White Dwarf: Once per game, when Grombrindal is activated he may select one team-mate within 2 squares. The selected team-mate gains one of the following Skills until the en of turn: reak Tackle, Dauntless Mighty Blow, Sure Feet.",
+    "cost": 170000,
+    "playsFor": "Clásica del Viejo Mundo, Copa Dedal Halfling o Superliga del Fin del Mundo"
+  },
+  {
+    "name": "Guffle Pusmaw",
+    "ma": 4,
+    "st": 5,
+    "ag": 4,
+    "pa": 6,
+    "av": 10,
+    "teamRestriction": "Human, Blocker",
+    "skills": [
+      "Foul Appearance",
+      "Loner (4+)",
+      "Monstrous Mouth",
+      "Nerves of Steel",
+      "On the Ball",
+      "Plague Ribbon"
+    ],
+    "specialRuleText": "Quick Bite: Once per game, if Guffle is marking an opposing player who catches the ball, he may inmmediately make an unmodified Armour roll, and subsequent injury roll if necessary, against that player. If the target's Armour is broken, Guffle immediately gains possession of the ball. No Turnover is caused as a result of using this special rule.",
+    "cost": 150000,
+    "playsFor": "Elegidos de Nurgle"
+  },
+  {
+    "name": "H'Thark the Unstoppable",
+    "ma": 6,
+    "st": 6,
+    "ag": 3,
+    "pa": 4,
+    "av": 10,
+    "teamRestriction": "Dwarf, Blitzer",
+    "skills": [
+      "Block",
+      "Break Tackle",
+      "Defensive",
+      "Juggernaut",
+      "Loner (4+)",
+      "Sprint",
+      "Sure Feet",
+      "Thick Skull",
+      "Unsteady"
+    ],
+    "specialRuleText": "Unstoppable Momentum: Whenever H'Thark performs a Blitz action, he may re-roll a single block dice.",
+    "cost": 300000,
+    "playsFor": "Reyerta en las Yermas o Elegidos de Hashut"
+  },
+  {
+    "name": "Hakflem Skuttlespike",
+    "ma": 8,
+    "st": 3,
+    "ag": 2,
+    "pa": 3,
+    "av": 8,
+    "teamRestriction": "Skaven, Runner",
+    "skills": [
+      "Dodge",
+      "Extra Arms",
+      "Loner (4+)",
+      "Prehensile Tail",
+      "Two Heads"
+    ],
+    "specialRuleText": "Treacherous: Once per game, if a team-mate in an adjacent square to Hakflem is in possession of the ball when Hakflem is activated, that player may immediately be Knocked Down and Hakflem may take possession of the ball. No Turnover is caused as a result of using this special rule",
+    "cost": 200000,
+    "playsFor": "Reto del Inframundo"
+  },
+  {
+    "name": "Helmut Wulf",
+    "ma": 6,
+    "st": 3,
+    "ag": 3,
+    "pa": null,
+    "av": 9,
+    "teamRestriction": "Human, Special",
+    "skills": [
+      "Chainsaw",
+      "Loner (4+)",
+      "No Ball",
+      "Pro",
+      "Secret Weapon",
+      "Stand Firm"
+    ],
+    "specialRuleText": "Old Pro: Once per game, Helmut may use his Pro skill to re-roll a single dice rolled as part of an Armour roll",
+    "cost": 140000,
+    "playsFor": "Clásica del Viejo Mundo"
+  },
+  {
+    "name": "Ivan 'The Animal' Deathshroud",
+    "ma": 6,
+    "st": 4,
+    "ag": 4,
+    "pa": 5,
+    "av": 9,
+    "teamRestriction": "Human, Skeleton, Undead, Blitzer",
+    "skills": [
+      "Block",
+      "Disturbing Presence",
+      "Hatred (Dwarf)",
+      "Juggernaut",
+      "Loner (4+)",
+      "Regeneration",
+      "Strip Ball",
+      "Tackle"
+    ],
+    "specialRuleText": "Dwarven Scourge: Once per game, when an opposition player is Knocked Down as a result of a Block action performed by Ivan, you may apply an additional +1 modifier to the Armour roll or Injury roll. If this is against a Dwarfen player from any team, this may instead be a +2 modifier.",
+    "cost": 210000,
+    "playsFor": "Selectiva de Sylvania"
+  },
+  {
+    "name": "Ivar Eriksson",
+    "ma": 6,
+    "st": 4,
+    "ag": 3,
+    "pa": 4,
+    "av": 9,
+    "teamRestriction": "Human, Blitzer",
+    "skills": [
+      "Block",
+      "Guard",
+      "Loner (3+)",
+      "Tackle"
+    ],
+    "specialRuleText": "Raiding Party: Once per drive, whenever Ivar begins his activation, he may choose one Open player on his team within five squares. The chosen player may immediately move one square, ignoring Tackle Zones, though they must end this move Marking an opposition player.",
+    "cost": 215000,
+    "playsFor": "Clásica del Viejo Mundo"
+  },
+  {
+    "name": "Jeremiah Kool",
+    "ma": 8,
+    "st": 3,
+    "ag": 1,
+    "pa": 2,
+    "av": 9,
+    "teamRestriction": "Elf, Runner",
+    "skills": [
+      "Block",
+      "Diving Catch",
+      "Dodge",
+      "Dump-off",
+      "Loner (4+)",
+      "Nerves of Steel",
+      "On the Ball",
+      "Pass",
+      "Sidestep"
+    ],
+    "specialRuleText": "The Flashing Blade: Once per game, at the starts of his activation, Jeremiah may declare a Stab Action against an opposition player he is Marking. After performing the Stab Special Action, Jeremiah may then perform a Move Action before his activation ends.",
+    "cost": 300000,
+    "playsFor": "Liga de los Reinos Elfos"
+  },
+  {
+    "name": "Jordell Freshbreeze",
+    "ma": 8,
+    "st": 3,
+    "ag": 1,
+    "pa": 3,
+    "av": 8,
+    "teamRestriction": "Elf, Blitzer",
+    "skills": [
+      "Block",
+      "Diving Catch",
+      "Dodge",
+      "Leap",
+      "Loner (4+)",
+      "Sidestep",
+      "Steady Footing"
+    ],
+    "specialRuleText": "Swift as the Breeze: Once per game, Jordell can choose to pass a single Dodge, Leap or Rush test on a 2+, regardless of any modifiers.",
+    "cost": 280000,
+    "playsFor": "Liga de los Reinos Elfos o Liga de los Bosques"
+  },
+  {
+    "name": "Josef Bugman",
+    "ma": 5,
+    "st": 3,
+    "ag": 3,
+    "pa": 4,
+    "av": 9,
+    "teamRestriction": "Dwarf, Blocker",
+    "skills": [
+      "Block",
+      "Drunkard",
+      "Fend",
+      "Loner (3+)",
+      "Tackle",
+      "Taunt",
+      "Thick Skull"
+    ],
+    "specialRuleText": "Dwarven Grit: Once per game, when Josef’s armour is broken as the result of an Armour Roll, you may choose to have  the Armour Roll re-rolled",
+    "cost": 180000,
+    "playsFor": "Clásica del Viejo Mundo o Superliga del Fin del Mundo"
+  },
+  {
+    "name": "Karla Von Kill",
+    "ma": 6,
+    "st": 4,
+    "ag": 3,
+    "pa": 4,
+    "av": 9,
+    "teamRestriction": "Human, Blitzer",
+    "skills": [
+      "Block",
+      "Dauntless",
+      "Dodge",
+      "Jump Up",
+      "Loner (4+)"
+    ],
+    "specialRuleText": "Indomitable: Once per game, when Karla successfully rolls to use her Dauntless skill, she may increase her Strength characteristic to double that of the nominated target of her Block action",
+    "cost": 210000,
+    "playsFor": "Clásica del Viejo Mundo o Superliga Lustriana"
+  },
+  {
+    "name": "Kiroth Krakeneye",
+    "ma": 7,
+    "st": 3,
+    "ag": 2,
+    "pa": 3,
+    "av": 9,
+    "teamRestriction": "Elf, Runner",
+    "skills": [
+      "Disturbing Presence",
+      "Foul Appearance",
+      "Loner (4+)",
+      "On the Ball",
+      "Tackle",
+      "Tentacles"
+    ],
+    "specialRuleText": "Black Ink: Once per game, at the start of any of his activations, Kiroth can choose an opposition player he is marking. The chosen player loses their Tackle Zone until they are next reactivated.",
+    "cost": 160000,
+    "playsFor": "Liga de los Reinos Elfos"
+  },
+  {
+    "name": "Kreek 'The Verminator' Rustgouger",
+    "ma": 4,
+    "st": 7,
+    "ag": 4,
+    "pa": null,
+    "av": 10,
+    "teamRestriction": "Skaven, Big Guy, Special",
+    "skills": [
+      "Ball & Chain",
+      "Loner (4+)",
+      "Mighty Blow",
+      "No Hands",
+      "Prehensile Tail",
+      "Secret Weapon"
+    ],
+    "specialRuleText": "I'll Be Back: The first time in a game that Kreek is sent off due to his secret weapon, he is not sent off and instead may continue as part of the game.",
+    "cost": 180000,
+    "playsFor": "Reto del Inframundo"
+  },
+  {
+    "name": "Lord Borak The Despoiler",
+    "ma": 5,
+    "st": 5,
+    "ag": 3,
+    "pa": 5,
+    "av": 10,
+    "teamRestriction": "Human, Blocker",
+    "skills": [
+      "Block",
+      "Dirty Player",
+      "Loner (3+)",
+      "Mighty Blow",
+      "Sneaky Git",
+      "Leader",
+      "Put the Boot In"
+    ],
+    "specialRuleText": "Lord of Chaos: Once per game, when Lord Borak performs a Block Action he may re-roll a single Block Dice.",
+    "cost": 270000,
+    "playsFor": "Competición del Caos"
+  },
+  {
+    "name": "Lucien Swift",
+    "ma": 7,
+    "st": 3,
+    "ag": 2,
+    "pa": 5,
+    "av": 9,
+    "teamRestriction": "Elf, Blitzer",
+    "skills": [
+      "Block",
+      "Loner (4+)",
+      "Mighty Blow",
+      "Tackle"
+    ],
+    "specialRuleText": "Working in Tandem: The Swift Twins must be hired as a pair. Additionally,, if Lucien performs a Block Action against an opposition player who is also Marked by Valen, Lucien may re-roll a single Block Dice.",
+    "cost": 300000,
+    "playsFor": "Liga de los Reinos Elfos (debe contratarse con Valen Swift)"
+  },
+  {
+    "name": "Maple Highgroye",
+    "ma": 3,
+    "st": 5,
+    "ag": 5,
+    "pa": 5,
+    "av": 11,
+    "teamRestriction": "Treeman, Big Guy",
+    "skills": [
+      "Brawler",
+      "Grab",
+      "Loner (4+)",
+      "Mighty Blow",
+      "Stand Firm",
+      "Tentacles",
+      "Thick Skull"
+    ],
+    "specialRuleText": "Vicious Vines: Once per half, when Maple declares a Block action he may do so against an opposition player who is 2 squares away following all the normal rules for making a Block, though he may not follow up. This Block action cannot be as part of a Blitz action.",
+    "cost": 210000,
+    "playsFor": "Liga de los Bosques"
+  },
+  {
+    "name": "Max Spleenripper",
+    "ma": 5,
+    "st": 4,
+    "ag": 4,
+    "pa": null,
+    "av": 9,
+    "teamRestriction": "Human, Special",
+    "skills": [
+      "Chainsaw",
+      "Loner (4+)",
+      "Secret Weapon"
+    ],
+    "specialRuleText": "Maximum Carnage: Once per game, after Max performs a Chainsaw Attack Special action he may immediately perform another Chainsaw Attack Special action that targets a different opposition player.",
+    "cost": 130000,
+    "playsFor": "Favorito de Khorne"
+  },
+  {
+    "name": "Morg 'n' Thorg",
+    "ma": 6,
+    "st": 6,
+    "ag": 3,
+    "pa": 4,
+    "av": 11,
+    "teamRestriction": "Ogre, Big Guy",
+    "skills": [
+      "Block",
+      "Bullseye",
+      "Hatred (Undead)",
+      "Loner (4+)",
+      "Mighty Blow",
+      "Thick Skull",
+      "Throw Team-mate"
+    ],
+    "specialRuleText": "The Ballista: Once per game, if Morg fails the Passing Ability test when making a Pass action or a Throw Team-mate action, you may re-roll the D6",
+    "cost": 340000,
+    "playsFor": "Cualquier equipo excepto de la Selectiva de Sylvania"
+  },
+  {
+    "name": "Nobbla Blackwart",
+    "ma": 6,
+    "st": 2,
+    "ag": 3,
+    "pa": null,
+    "av": 8,
+    "teamRestriction": "Goblin, Special",
+    "skills": [
+      "Block",
+      "Chainsaw",
+      "Dodge",
+      "Loner (4+)",
+      "Saboteur",
+      "Secret Weapon",
+      "Stunty"
+    ],
+    "specialRuleText": "Kick'em while they're down!: Once per game, Nobbla may use the Chainsaw Attack Special action against a Prone or Stunned opposition player. This does not count as a Foul action and so Nobbla cannot be Sent-off when using this ability.",
+    "cost": 120000,
+    "playsFor": "Reto del Inframundo o Reyerta en las Yermas"
+  },
+  {
+    "name": "Puggy Baconbreath",
+    "ma": 5,
+    "st": 3,
+    "ag": 3,
+    "pa": 3,
+    "av": 8,
+    "teamRestriction": "Halfling, Blitzer",
+    "skills": [
+      "Block",
+      "Dodge",
+      "Loner (3+)",
+      "Nerves of Steel",
+      "Right Stuff",
+      "Stunty"
+    ],
+    "specialRuleText": "Halfling Luck: Once per game, Puggy may re-roll one dice that was rolled either as a single dice, as part of a multiple dice roll, or as part of a dice pool (this cannot be a dice that was rolled as part of an Armour, Injury or Casualty roll).",
+    "cost": 130000,
+    "playsFor": "Copa Dedal Halfling o Clásica del Viejo Mundo"
+  },
+  {
+    "name": "Rashnak Backstabber",
+    "ma": 7,
+    "st": 3,
+    "ag": 3,
+    "pa": 5,
+    "av": 8,
+    "teamRestriction": "Goblin, Special",
+    "skills": [
+      "Loner (4+)",
+      "Shadowing",
+      "Sidestep",
+      "Sneaky Git",
+      "Stab"
+    ],
+    "specialRuleText": "Toxin Connoisseur: Once per game, when Rashnak successfully breaks an opposition player's armour as a result of a Stab Special action, you may apply an additional +1 modifier to the Injury roll. This modifier may be applied after the roll has been made.",
+    "cost": 130000,
+    "playsFor": "Reyerta en las Yermas"
+  },
+  {
+    "name": "Ripper Bolgrot",
+    "ma": 4,
+    "st": 6,
+    "ag": 5,
+    "pa": 4,
+    "av": 10,
+    "teamRestriction": "Troll, Big Guy",
+    "skills": [
+      "Bullseye",
+      "Grab",
+      "Loner (4+)",
+      "Mighty Blow",
+      "Regeneration",
+      "Throw Team-mate"
+    ],
+    "specialRuleText": "Thinking Man's Troll: Once per half, Ripper may re-roll one dice that was rolled either as a single dice, as part o a multiple dice roll, or as part of a dice pool (this cannot be a dice that was rolled as part of an Armour, Injury or Casualty roll).",
+    "cost": 250000,
+    "playsFor": "Reyerta en las Yermas o Reto del Inframundo"
+  },
+  {
+    "name": "Rodney Roachbait",
+    "ma": 6,
+    "st": 2,
+    "ag": 3,
+    "pa": 4,
+    "av": 7,
+    "teamRestriction": "Halfling, Special",
+    "skills": [
+      "Catch",
+      "Diving Catch",
+      "Jump Up",
+      "Loner (4+)",
+      "On the Ball",
+      "Sidestep",
+      "Stunty",
+      "Wrestle"
+    ],
+    "specialRuleText": "Catch of the Day: Once per half, if Rodney is Standing and begins his activation within 3 squares of a ball which is on the ground he may roll a D6. on a 1-2, nothing happens. On a 3+, Rodney inmmediately gains possession of the ball.",
+    "cost": 70000,
+    "playsFor": "Liga de los Bosques"
+  },
+  {
+    "name": "Rowana Foresfoot",
+    "ma": 6,
+    "st": 3,
+    "ag": 3,
+    "pa": 4,
+    "av": 8,
+    "teamRestriction": "Gnome, Blocker",
+    "skills": [
+      "Dodge",
+      "Dump-off",
+      "Guard",
+      "Horns",
+      "Jump Up",
+      "Leap",
+      "Loner (4+)"
+    ],
+    "specialRuleText": "Bounding Leap: Once per game, after declaring that she will Leap but before rolling any dice, Rowana may choose to use this special rule. If she does, Rowana suffers no negative modifiers for the Agility test to Leap and may choose to re-roll the result.",
+    "cost": 160000,
+    "playsFor": null
+  },
+  {
+    "name": "Roxanna Darknail",
+    "ma": 8,
+    "st": 3,
+    "ag": 1,
+    "pa": 3,
+    "av": 8,
+    "teamRestriction": "Elf, Special",
+    "skills": [
+      "Dodge",
+      "Frenzy",
+      "Jump Up",
+      "Juggernaut",
+      "Leap",
+      "Loner (4+)"
+    ],
+    "specialRuleText": "Slashing Nails: Once per half, when Roxanna declares a Blitz Action, she gains the Claws Skill until the end of her activation.",
+    "cost": 270000,
+    "playsFor": "Liga de los Reinos Elfos"
+  },
+  {
+    "name": "Rumbelow Sheepskin",
+    "ma": 6,
+    "st": 3,
+    "ag": 3,
+    "pa": 5,
+    "av": 8,
+    "teamRestriction": "Halfling, Blitzer",
+    "skills": [
+      "Block",
+      "Horns",
+      "Juggernaut",
+      "Loner (4+)",
+      "Tackle",
+      "Thick Skull"
+    ],
+    "specialRuleText": "Ram: Once per game, when an opposition player is Knocked Down as the result of a Block action performed by Rumbelow, you may apply an additional +1 modifier to either the Armour roll or Injury roll. This modifier may be applied after the roll has been made.",
+    "cost": 170000,
+    "playsFor": "Copa Dedal Halfling"
+  },
+  {
+    "name": "Scrappa Sorehead",
+    "ma": 7,
+    "st": 2,
+    "ag": 3,
+    "pa": 5,
+    "av": 8,
+    "teamRestriction": "Goblin, Special",
+    "skills": [
+      "Dirty Player",
+      "Dodge",
+      "Loner (4+)",
+      "Pogo Stick",
+      "Righy Stuff",
+      "Sprint",
+      "Stunty",
+      "Sure Feet"
+    ],
+    "specialRuleText": "Yoink!: Once per game, when Scrappa attenpts to interfere with a Pass action, he may roll a D6. On a 2+, Scrappa does not need to roll to interfere with the Pass action, instead he automatically makes an interception and gains control of the ball.",
+    "cost": 120000,
+    "playsFor": "Reto del Inframundo o Reyerta en las Yermas"
+  },
+  {
+    "name": "Scyla Anfingrimm",
+    "ma": 5,
+    "st": 5,
+    "ag": 4,
+    "pa": 6,
+    "av": 10,
+    "teamRestriction": "Spawn, Big Guy",
+    "skills": [
+      "Claws",
+      "Frenzy",
+      "Loner (4+)",
+      "Mighty Blow",
+      "Prehensile Tail",
+      "Thick Skull",
+      "Unchannelled Fury"
+    ],
+    "specialRuleText": "Fury of the Blood God: Once per game, if Scyla rolls a 1 for his Unchannelled Fury roll after declaring a Block Action then, instead of applying the usual effects of Unchanneled Fry, Scyla may perform two Block Actions instead. The first Block Action must be fully resolved, including the use of the Frenzy Skill, before the second one is performed.",
+    "cost": 200000,
+    "playsFor": "Favorito de Khorne"
+  },
+  {
+    "name": "Skitter Stab-Stab",
+    "ma": 9,
+    "st": 2,
+    "ag": 2,
+    "pa": 4,
+    "av": 8,
+    "teamRestriction": "Skaven, Runner",
+    "skills": [
+      "Dodge",
+      "Loner (4+)",
+      "Prehensile Tail",
+      "Shadowing",
+      "Stab"
+    ],
+    "specialRuleText": "Master Assasin: Once per game, when Skitter succesfully breaks an opposition player's armour as a result of a Stab Special action, he may choose to re-roll the Armour roll.",
+    "cost": 170000,
+    "playsFor": "Reto del Inframundo"
+  },
+  {
+    "name": "Skrorg Snowpelt",
+    "ma": 5,
+    "st": 5,
+    "ag": 4,
+    "pa": 6,
+    "av": 9,
+    "teamRestriction": "Yhetee, Big Guy",
+    "skills": [
+      "Block",
+      "Claws",
+      "Disturbing Presence",
+      "Juggernaut",
+      "Loner (4+)",
+      "Mighty Blow"
+    ],
+    "specialRuleText": "Pump Up the Crowd: Once per game, when Skrorg causes an opposition player to be removed as a Casualty as the result of a Block action, Skrorg's controlling coach gains one team re-roll. If this re-roll has not been used by the end of the drive, it is lost.",
+    "cost": 240000,
+    "playsFor": "Clásica del Viejo Mundo o Superliga del Fin del Mundo"
+  },
+  {
+    "name": "Skrull Halfheight",
+    "ma": 6,
+    "st": 3,
+    "ag": 4,
+    "pa": 3,
+    "av": 9,
+    "teamRestriction": "Dwarf, Skeleton, Undead, Thrower",
+    "skills": [
+      "Accurate",
+      "Loner (4+)",
+      "Nerves of Steel",
+      "Pass",
+      "Regeneration",
+      "Sure Hands",
+      "Thick Skull"
+    ],
+    "specialRuleText": "Strong Passing Game: Once per game, after making a Passing Ability test to perform a Pass action, Skrull may choose to modify the dice roll by adding his Strength characteristic to a maximum of 6.",
+    "cost": 150000,
+    "playsFor": "Selectiva de Sylvania o Superliga del Fin del Mundo"
+  },
+  {
+    "name": "Swiftyne Glimmershard",
+    "ma": 7,
+    "st": 2,
+    "ag": 3,
+    "pa": 5,
+    "av": 7,
+    "teamRestriction": "Spite, Special",
+    "skills": [
+      "Disturbing Presence",
+      "Fend",
+      "Loner (4+)",
+      "Side Step",
+      "Stab",
+      "Stunty"
+    ],
+    "specialRuleText": "Furious Outburst: Once per half, so long as she is standing at the start of the activation, Swiftvine can place herself adjacent to a standing opposition player within 3 squares of her and immediately make a Stab Special action against them. She may then replace herself in an unoccupied square within 3 squares of her new position. Her activation then immediately ends. This counts as the team's Blitz action for the turn.",
+    "cost": 110000,
+    "playsFor": "Liga de los Bosques"
+  },
+  {
+    "name": "The Black Gobbo",
+    "ma": 6,
+    "st": 2,
+    "ag": 3,
+    "pa": 3,
+    "av": 8,
+    "teamRestriction": "Goblin, Special",
+    "skills": [
+      "Bombardier",
+      "Disturbing Presence",
+      "Dodge",
+      "Loner (3+)",
+      "Side Step",
+      "Sneaky Git",
+      "Stab",
+      "Stunty"
+    ],
+    "specialRuleText": "Sneakiest of the Lot: If your team includes the Black Gobbo, you may commit two Foul actions per team turn, provided one of your Foul actions is committed by the Black Gobbo himself",
+    "cost": 210000,
+    "playsFor": "Underworld Challenge o Reyerta en las Yermas"
+  },
+  {
+    "name": "The Mighty Zug",
+    "ma": 5,
+    "st": 5,
+    "ag": 4,
+    "pa": 6,
+    "av": 10,
+    "teamRestriction": "Human, Blocker",
+    "skills": [
+      "Block",
+      "Loner (4+)",
+      "Mighty Blow",
+      "Unsteady"
+    ],
+    "specialRuleText": "Crushing Blow: Once per game, when an opposition player is Knocked Down as the result of a Block action performed by Zug, you may apply an additional +1 modifier to the Armour roll. This modifier may be applied after the roll has been made",
+    "cost": 220000,
+    "playsFor": "Clásica del Viejo Mundo o Superliga del Fin del Mundo"
+  },
+  {
+    "name": "Thorsson Stoutmead",
+    "ma": 6,
+    "st": 3,
+    "ag": 4,
+    "pa": 3,
+    "av": 8,
+    "teamRestriction": "Human, Lineman",
+    "skills": [
+      "Block",
+      "Drunkard",
+      "Loner (3+)",
+      "Thick Skull"
+    ],
+    "specialRuleText": "Beer Barrel Bash: Once per Drive, at the start of his activation, Thorsson may select an opposition player within three squares and roll a D6. On a 3+, the selected player is immediately Knocked Down. On a 2, nothing happens. On a 1, Thorsson Falls Over. After using this special rule, Thorsson’s activation immediately ends.",
+    "cost": 170000,
+    "playsFor": "Clásica del Viejo Mundo o Superliga del Fin del Mundo"
+  },
+  {
+    "name": "Valen Swift",
+    "ma": 7,
+    "st": 3,
+    "ag": 2,
+    "pa": 2,
+    "av": 8,
+    "teamRestriction": "Elf, Thrower",
+    "skills": [
+      "Accurate",
+      "Loner (4+)",
+      "Nerves of Steel",
+      "Pass",
+      "Safe Pass",
+      "Sure Hands"
+    ],
+    "specialRuleText": "Working in Tandem: The Swift Twins must be hired as a pair. Additionally, if Valen performs a Pass Action that turrets a square containing Lucien, then Valen suffers no modifier to the PA Test for the range of the Pass Action.",
+    "cost": 0,
+    "playsFor": "Liga de los Reinos Elfos (debe contratarse con Lucien Swift)"
+  },
+  {
+    "name": "Varag Ghoul-Chewer",
+    "ma": 6,
+    "st": 5,
+    "ag": 3,
+    "pa": 5,
+    "av": 10,
+    "teamRestriction": "Orc, Blocker",
+    "skills": [
+      "Block",
+      "Jump Up",
+      "Loner (4+)",
+      "Mighty Blow",
+      "Thick Skull"
+    ],
+    "specialRuleText": "Krump and Smash: Once per game, when an opposition player is Knocked Down as a result of a Block Action performed by Varag, he may re-roll the Armour Roll",
+    "cost": 260000,
+    "playsFor": "Reyerta en las Yermas"
+  },
+  {
+    "name": "Wilhelm Chaney",
+    "ma": 8,
+    "st": 4,
+    "ag": 3,
+    "pa": 4,
+    "av": 9,
+    "teamRestriction": "Werewolf, Undead, Blitzer",
+    "skills": [
+      "Catch",
+      "Claws",
+      "Frenzy",
+      "Loner (4+)",
+      "Regeneration",
+      "Wrestle"
+    ],
+    "specialRuleText": "Savage Mauling: Once per game, when Wilhelm makes an Injury roll against an opposing player, he may choose to re-roll the result",
+    "cost": 220000,
+    "playsFor": "Selectiva de Sylvania"
+  },
+  {
+    "name": "Willow Rosebark",
+    "ma": 6,
+    "st": 4,
+    "ag": 3,
+    "pa": 5,
+    "av": 9,
+    "teamRestriction": "Drayd, Blitzer",
+    "skills": [
+      "Dauntless",
+      "Loner (4+)",
+      "Side Step",
+      "Thick Skull"
+    ],
+    "specialRuleText": "Woodland Fury: Once per game, when Willow performs a Block Action that would result in her being Knocked Down, she can choose to re-roll a single Block Dice.",
+    "cost": 160000,
+    "playsFor": "Liga de los Bosques"
+  },
+  {
+    "name": "Withergrasp Doubledrool",
+    "ma": 6,
+    "st": 3,
+    "ag": 4,
+    "pa": 4,
+    "av": 9,
+    "teamRestriction": "Beastman, Blocker",
+    "skills": [
+      "Loner (4+)",
+      "Prehensile Tall",
+      "Tackle",
+      "Tentacles",
+      "Two Heads",
+      "Wrestle"
+    ],
+    "specialRuleText": "Watch Out!: The first time each half that Withegrasp is the target of an opposition player's Block action, he counts as having the Dodge skill.",
+    "cost": 170000,
+    "playsFor": "Elegidos de Nurgle"
+  },
+  {
+    "name": "Zolcath the Zoat",
+    "ma": 5,
+    "st": 5,
+    "ag": 4,
+    "pa": 5,
+    "av": 10,
+    "teamRestriction": "Zoat, Big Guy",
+    "skills": [
+      "Disturbing Presence",
+      "Juggernaut",
+      "Loner (4+)",
+      "Mighty Blow",
+      "Prehensile Tail",
+      "Regeneration",
+      "Sure Feet"
+    ],
+    "specialRuleText": "“Excuse me are you a Zoat?”: Once per game, when Zolcatch is activated he may select an opposition player within 3 squares. The selected player immediately loses their Tackle Zone until they are next activated.",
+    "cost": 220000,
+    "playsFor": "Liga de los Reinos Elfos o Superliga Lustriana"
+  },
+  {
+    "name": "Zzharg Madeye",
+    "ma": 4,
+    "st": 4,
+    "ag": 4,
+    "pa": 3,
+    "av": 10,
+    "teamRestriction": "Dwarf, Special",
+    "skills": [
+      "Cannoneer",
+      "Hail Mary Pass",
+      "Loner (4+)",
+      "Nerves of Steel",
+      "Secret Weapon",
+      "Thick Skull"
+    ],
+    "specialRuleText": "“Blastin’ Solves Everything”: Once per half, at the start of his activation, Zzharg may perform a Blunderbuss Blast Special action. When he does, select a Standing opposition player within 3 squares of Zzharg and roll a D6. On a 3+, the selected player is hit; immediately make an unmodified Armour roll, and subsquent Injury roll if necessary, against the selected player. On a 2, the opposing coach selects a player (from either team, but not Zzharg) within 3 squares of the original selected player to be hit instead. On a 1, Zzharg is hit instead. Make an Armour Roll for whichever player is hit. Zzharg’s activation then immediately ends.",
+    "cost": 130000,
+    "playsFor": "Elegidos de Hashut"
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "name": "CAPITÁN DEL EQUIPO",
+    "description": "Al crear la plantilla, puedes designar a un jugador (que no sea Grandullón) como Capitán; este gana la habilidad Pro gratis. Mientras el Capitán esté en el campo, si el equipo usa una Segunda Oportunidad, tira 1D6: con un 6 natural, la Segunda Oportunidad es gratuita. Si el Capitán es eliminado del roster, se puede nombrar uno nuevo en la Secuencia anterior al partido de la siguiente jornada."
+  },
+  {
+    "name": "SOBORNOS Y CORRUPCIÓN",
+    "description": "Estos equipos son expertos en presionar a los árbitros. Una vez por partido, cuando el entrenador obtenga un 1 al realizar una tirada de Protestar al Árbitro, puede repetir el dado."
+  },
+  {
+    "name": "ELEGIDOS DE...",
+    "description": "Al crear la hoja de plantilla, el equipo debe elegir una alineación de entre las opciones disponibles en su roster (ej. Khorne, Nurgle, Slaanesh, Tzeentch, Hashut o Caos Absoluto). Esta elección es permanente y determina a qué Incentivos y Jugadores Estrella tiene acceso el equipo."
+  },
+  {
+    "name": "SEÑORES DE LOS NO MUERTOS",
+    "description": "Una vez por partido, si un jugador rival con FU 4 o menos (y que no tenga el rasgo Escurridizo) sufre un resultado de Muerto, el equipo puede Levantar a los muertos. Esto añade inmediatamente un jugador Línea de su lista de equipo a la zona de Reservas, pudiendo exceder temporalmente los 16 jugadores. Tras el partido, puede ficharse de forma permanente gratis si hay espacio en la plantilla."
+  },
+  {
+    "name": "COLAR JUGADORES (SWARMING)",
+    "description": "Tras el despliegue de ambos equipos al inicio de una entrada, el equipo tira 1D3. Puede colocar esa cantidad de jugadores Línea adicionales de su zona de Reservas en el campo, permitiendo tener más de los 11 jugadores habituales sobre el césped."
+  },
+  {
+    "name": "LÍNEAS PRESCINDIBLES",
+    "description": "En ligas, al calcular la Valoración Actual del Equipo (VAE), el coste de fichaje de cualquier jugador en la posición de Línea se trata como 0 monedas de oro. Cualquier incremento de valor por mejoras se suma de forma normal."
+  },
+  {
+    "name": "BRUTOS BRUTALES",
+    "description": "Equipos que valoran más la carnicería que el marcador. Durante una liga, los jugadores de este equipo ganan 3 PE por causar una baja (en lugar de los 2 habituales) y solo ganan 2 PE por anotar un Touchdown (en lugar de los 3 habituales)"
+  }
+]

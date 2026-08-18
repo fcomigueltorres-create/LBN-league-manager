@@ -141,3 +141,12 @@ dist
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 .vite/
+
+/src/generated/prisma
+
+# Vendored AI-agent skill docs installed by `prisma init` / `next dev`
+# (large reference bundles, not app code)
+/.agents/
+/.claude/
+/.windsurf/
+skills-lock.json
